@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.51
+> 教材页 p.50（PDF p.51）
 
 
 **7 Let's go to the museum**
@@ -128,7 +128,7 @@ B The menu has cheap meals before 12 o'clock.
 
 C There is a time when you can get cheaper coffee.
 
-> 教材页 p.52
+> 教材页 p.51（PDF p.52）
 
 
 **4 For each question, choose the correct answer.**
@@ -254,7 +254,7 @@ g Sandra started her new school.
 
 **4 Look at the blog again and find an example of a past simple question and a negative.**
 
-> 教材页 p.53
+> 教材页 p.52（PDF p.53）
 
 
 **5 Complete the rules with words from the box.**
@@ -369,7 +369,7 @@ Yes, I did. I chatted with my friend.
 
 **13 Work in pairs. Ask and answer your questions. Be careful with the pronunciation of the verbs!**
 
-> 教材页 p.54
+> 教材页 p.53（PDF p.54）
 
 
 <table><tr><td colspan="5">—church— cinema factory hospital hotelmosque museum post office stadium train station</td></tr></table>
@@ -464,7 +464,7 @@ C the supermarket
 
 ### 更多资料关注微信 sun358080139
 
-> 教材页 p.55
+> 教材页 p.54（PDF p.55）
 
 
 Don't go to expensive restaurants.
@@ -562,7 +562,7 @@ Excuse me, where is the cinema?
 
 ![](../../images/409f4f477cc3c0a62ce0873a075c957f801eb283997b3ac1a44b0ee1fa569d3c.jpg)
 
-> 教材页 p.56
+> 教材页 p.55（PDF p.56）
 
 
 ### Speaking Part 2

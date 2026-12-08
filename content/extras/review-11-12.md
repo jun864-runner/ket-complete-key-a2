@@ -1,6 +1,6 @@
-# Vocabulary & Grammar Review 11
+# Vocabulary & Grammar Review 11–12
 
-> Unit 11 相关的词汇与语法复习。
+> Units 11–12 的词汇与语法复习。
 
 ## 快速用法
 
@@ -10,7 +10,7 @@
 
 ## 教材内容（按页整理）
 
-> 教材页 p.91
+> 教材页 p.90（PDF p.91）
 
 
 **11 Vocabulary and grammar review**
@@ -128,7 +128,7 @@ B: ____where. I stayed in and watched TV.
 
 6 I feel s....
 
-> 教材页 p.92
+> 教材页 p.91（PDF p.92）
 
 
 ### Grammar

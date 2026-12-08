@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.29
+> 教材页 p.28（PDF p.29）
 
 
 **4 I'm shopping!**
@@ -140,7 +140,7 @@ Friday 5th May, 5.30–6.30
 
 Come and see student models wearing the latest fashions from local clothes shops.
 
-> 教材页 p.30
+> 教材页 p.29（PDF p.30）
 
 
 ![](../../images/df2576c49bcbbbb8879f9cef0afdbb5b2797496576d22ae60648c9853a4a0805.jpg)
@@ -320,7 +320,7 @@ I usually listen to pop music.
 
 ![](../../images/7d38e5e7d88fb1b9d5ffa19dcb0a48afaca80cc1f0e627e62d549f10379eb505.jpg)
 
-> 教材页 p.31
+> 教材页 p.30（PDF p.31）
 
 
 ### Vocabulary Adjectives
@@ -372,7 +372,7 @@ dirty — clean
 
 The teacher is wearing a new jacket.
 
-> 教材页 p.32
+> 教材页 p.31（PDF p.32）
 
 
 ![](../../images/a431b641f76c8bdcd6be97e4a623b34f67269f949a105a92de0d8922ce5f2e83.jpg)
@@ -445,7 +445,7 @@ Gap 6: Think of a word that is about time.
 
 B long C wide
 
-> 教材页 p.33
+> 教材页 p.32（PDF p.33）
 
 
 Oh dear. I think this hat is too (1) ....
@@ -583,7 +583,7 @@ beans
 
 big
 
-> 教材页 p.34
+> 教材页 p.33（PDF p.34）
 
 
 ![](../../images/267bfd874cdd8381f0387361ac23ca36928f3e925591bb2f6ec559ea02bf418f.jpg)
@@ -689,7 +689,7 @@ What does Noah do when he gets out of the lake? How many shoes has he got?
 
 How does his mother feel?
 
-> 教材页 p.35
+> 教材页 p.34（PDF p.35）
 
 
 ### Grammar
@@ -821,103 +821,3 @@ slices pieces
 
 
 <table><tr><td>Breakfast:</td><td>two (1).....slices.....of toastone (2)..... of cerealtwo (3)..... of coffee</td></tr><tr><td>Lunch:</td><td>a (4)..... of meat with saladtwo (5)..... of mineral water</td></tr><tr><td>Dinner:</td><td>one (6)..... of soupone pizzathree (7)..... of cake</td></tr></table>
-
-> 教材页 p.36
-
-
-### Grammar
-
-
-**1 Choose the correct options in italics.**
-
-
-Hi Maria,
-
-I (1) am / am being very happy that you are my new friend. I (2) am / am being 14 years old and I (3) live / am living in London. I (4) love / am loving music. At the moment I (5) listen / 'm listening to the new Little Mix album. I always (6) listen / am listening to music when I am at home.
-
-(7) Do you like / Are you liking music? I (8) send / 'm sending you some photos of my family now. Please send me some of yours.
-
-Jenny
-
-
-**2 Complete the sentences with the present simple or present continuous form of the verbs in brackets.**
-
-
-1 Simone....plays....(play) football every day.
-
-2 Look! Your father ..... (dance)!
-
-3 I (not understand) this question.
-
-4 That's strange. Martin ..... (not wear) socks today.
-
-5 (you / like) my new boots?
-
-6 What (Leila / read) now?
-
-
-**3 Rewrite the sentences. Use too or enough and the adjective in brackets.**
-
-
-1 This shirt is too small. (large) .This.shirt.isn't.large.enough.
-
-2 I'm not tall enough. (short)
-
-3 These exercises are too easy. (hard)
-
-4 It isn't safe enough. (dangerous)
-
-5 The end of this film is too sad. (happy)
-
-6 This car is too slow. (fast)
-
-
-### Vocabulary
-
-
-![](../../images/b30aee7662c93a21396123c693ba59a45b748a1398ab634a8f68be9bf423815e.jpg)
-
-
-**4 Complete the sentences with the opposite of the underlined adjectives.**
-
-
-1 Our new car isn't large. It's ....small....
-
-2 That isn't cheap! It's ....
-
-3 This room is . It isn't dark.
-
-4 Put on a clean pair of jeans. Those are too ....
-
-5 My bike is really old. Can I get a ____ one for my birthday?
-
-6 Sam's hair is very . I prefer it short.
-
-
-**5 Complete the words to make items of clothing or shops.**
-
-
-1 hat
-
-2 _h_-_t
-
-3 _o_k__o_
-
-4 ____ ser ____
-
-5 tra ____ s
-
-6 ____ ss
-
-7 s____r_a_k____
-
-8 S_C_S
-
-9 _w_ _t_r
-
-10 __e_i_t 更多资料关注微信
-sun358080139
-
-11 ____hts
-
-12 j_c_e_

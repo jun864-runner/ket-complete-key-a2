@@ -1,6 +1,6 @@
-# Vocabulary & Grammar Review 13
+# Vocabulary & Grammar Review 13–14
 
-> Unit 13 相关的词汇与语法复习。
+> Units 13–14 的词汇与语法复习。
 
 ## 快速用法
 
@@ -10,7 +10,7 @@
 
 ## 教材内容（按页整理）
 
-> 教材页 p.105
+> 教材页 p.104（PDF p.105）
 
 
 **13 Vocabulary and grammar review**
@@ -114,7 +114,7 @@ B: It.....be sunny when you're there.
 
 8 This baby has a happy laugh. He laughs....
 
-> 教材页 p.106
+> 教材页 p.105（PDF p.106）
 
 
 ### Grammar

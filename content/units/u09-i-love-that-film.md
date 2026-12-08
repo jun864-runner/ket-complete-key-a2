@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.65
+> 教材页 p.64（PDF p.65）
 
 
 ![](../../images/ffa0dc88e6879986884c6ed35931e0369833c1ff02ea9f7510ef0ac24675a1b4.jpg)
@@ -129,7 +129,7 @@ The final performance of Just you, me and Bobby is tonight. This is your last ch
 
 ![](../../images/4ae9181e2d8e58030028bcb414075be2210a01765f33577899e991c7e343d6ee.jpg)
 
-> 教材页 p.66
+> 教材页 p.65（PDF p.66）
 
 
 ### Reading Part 4
@@ -196,7 +196,7 @@ Later, Michael wrote a story about Paddington Bear, which became a book. That bo
 
 **4 Do you like stories about animals? What are your favourite ones?**
 
-> 教材页 p.67
+> 教材页 p.66（PDF p.67）
 
 
 ![](../../images/eebef6e2e2dd7c2dfec1226bf7690902b07f528c849941c190798c582fc68582.jpg)
@@ -326,7 +326,7 @@ Underline all the verbs in Exercise 4 ending in-ing. How are they pronounced? Li
 
 5 It soon stopped to rain.
 
-> 教材页 p.68
+> 教材页 p.67（PDF p.68）
 
 
 ### Vocabulary
@@ -434,7 +434,7 @@ Cost of adult tickets: (4) £.
 
 Teacher:
 
-> 教材页 p.69
+> 教材页 p.68（PDF p.69）
 
 
 ### Grammar
@@ -583,7 +583,7 @@ What did you think of it?
 
 It was awesome!
 
-> 教材页 p.70
+> 教材页 p.69（PDF p.70）
 
 
 ![](../../images/6eb62cae374ddd62e143b5c22854a20e9c55452ef903e9af9ba38be0923a77ec.jpg)

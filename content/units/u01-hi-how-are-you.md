@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.9
+> 教材页 p.8（PDF p.9）
 
 
 **1 Hi, how are you?**
@@ -103,7 +103,7 @@ Listen and check.
 
 Work in pairs. Practise the conversation. Give true information about yourself.
 
-> 教材页 p.10
+> 教材页 p.9（PDF p.10）
 
 
 ### Listening Part 1
@@ -247,7 +247,7 @@ C
 
 Listen. For these questions, choose the correct answer. Then listen again and check.
 
-> 教材页 p.11
+> 教材页 p.10（PDF p.11）
 
 
 ![](../../images/23a0ffa5445610a76bd3e7b5bb898604a32d5a22303a03563ff7e89bdf9c4f89.jpg)
@@ -324,7 +324,7 @@ Yes, she is.
 
 Does she do any sport?
 
-> 教材页 p.12
+> 教材页 p.11（PDF p.12）
 
 
 ![](../../images/9d38b2b6d2bdc959b342a4b1f59c65df4466c12375306ec52bf94ae5d63272a8.jpg)
@@ -410,7 +410,7 @@ Laura: I live with my mum and dad. I'm nearly 13 and I don't have any brothers o
 
 Chloe: I'm 13 years old – two years older than my little sister, Monica. ... I don't have any brothers ... My dad is a mechanic. My mum isn't from England ...
 
-> 教材页 p.13
+> 教材页 p.12（PDF p.13）
 
 
 **3 Look at the questions in Exercise 4 and underline the key words in each question.**
@@ -528,7 +528,7 @@ am happy am hungry do sport do the washing-up ride a bike walk to school
 
 **6 Work in pairs. Ask and answer How often ...? questions about your sentences from Exercise 5.**
 
-> 教材页 p.14
+> 教材页 p.13（PDF p.14）
 
 
 ### Speaking Part 1

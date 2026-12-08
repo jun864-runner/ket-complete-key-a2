@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.85
+> 教材页 p.84（PDF p.85）
 
 
 ![](../../images/ac7b22960642a03ad1c635ee7a50abd69c805852986c75df8051e28f20fd1017.jpg)
@@ -86,7 +86,7 @@ John Karen Jordan
 
 1 How do you get to school? 2 How long does it take?
 
-> 教材页 p.86
+> 教材页 p.85（PDF p.86）
 
 
 ![](../../images/763f613cd7247503752731dfc178052db9fb3ad06d139c52235296c0c6603bcb.jpg)
@@ -221,7 +221,7 @@ Mr and Mrs Zapp have travelled more than 320,000 kilometres in their old car. Th
 
 The family has been to more than 75 different countries, and thousands of people have invited them into their homes. Maybe they have visited a place near you. Have you seen them?
 
-> 教材页 p.87
+> 教材页 p.86（PDF p.87）
 
 
 **3 Read the sentences and answer the questions.**
@@ -336,7 +336,7 @@ Yes, I have. / No, I haven't.
 
 **9 Work in pairs. Ask and answer the questions.**
 
-> 教材页 p.88
+> 教材页 p.87（PDF p.88）
 
 
 ![](../../images/9e7c627692cee83727eb1366f51de28ad0d4bc4fa4a6b123cb5dc52699bdb086.jpg)
@@ -489,7 +489,7 @@ Meeting place: (5) Park
 
 ### Listen again and check.
 
-> 教材页 p.89
+> 教材页 p.88（PDF p.89）
 
 
 ![](../../images/8fff7d13ae3016da389bc8e2059349db981939c4fa399c0efc0144490f5b6bf4.jpg)
@@ -629,7 +629,7 @@ a bicycle a bus a car a coach a helicopter a motorbike a plane a taxi a train a 
 
 3 Work in pairs. Think of an interesting place you have visited. Imagine that your partner is visiting this place. Take turns to say how your partner should travel there.
 
-> 教材页 p.90
+> 教材页 p.89（PDF p.90）
 
 
 ### Writing Part 7

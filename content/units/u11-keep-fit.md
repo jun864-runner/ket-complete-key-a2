@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.79
+> 教材页 p.78（PDF p.79）
 
 
 ![](../../images/4193ea2101a3c187753b854d5cb85429f412ee5c38017e87299516ef402676ea.jpg)
@@ -127,7 +127,7 @@ Exam advice
 
 **2 Read the article about a personal trainer. For each question, choose the correct answer.**
 
-> 教材页 p.80
+> 教材页 p.79（PDF p.80）
 
 
 ![](../../images/1ccd5aff14bd90ef0cb01661fdf995dd0826408aaa2b410e45614c8f74883ec8.jpg)
@@ -222,7 +222,7 @@ Martha: Ha ha! You (3) .... get fit if you (4) .... work hard!
 
 Journalist: Oh well, never mind!
 
-> 教材页 p.81
+> 教材页 p.80（PDF p.81）
 
 
 ![](../../images/ade1b8a595bf19dac560f13bc25af8482a5a68598dfe4023654e52a65c531649.jpg)
@@ -337,7 +337,7 @@ Parts of the body
 
 ![](../../images/1c6a145f6c62a289854c052f9509a836d6452756133a0ee71f7564aa0503e69a.jpg)
 
-> 教材页 p.82
+> 教材页 p.81（PDF p.82）
 
 
 **2 Which parts of the body are most important for these activities?**
@@ -434,7 +434,7 @@ concentrate /kɒnsəntreɪt/ verb to think very hard about the thing you are doi
 
 Be quiet – I'm trying to concentrate.
 
-> 教材页 p.83
+> 教材页 p.82（PDF p.83）
 
 
 **2 Read the article. What is unusual about the school?**
@@ -546,7 +546,7 @@ I feel sick.
 
 Go to the doctor.
 
-> 教材页 p.84
+> 教材页 p.83（PDF p.84）
 
 
 ### Speaking Part 2

@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.99
+> 教材页 p.98（PDF p.99）
 
 
 **14 Keep in touch!**
@@ -134,7 +134,7 @@ Think about a website that you like or use often.
 
 5 terrible e It took a long time.
 
-> 教材页 p.100
+> 教材页 p.99（PDF p.100）
 
 
 ![](../../images/fcce8eee058e7d371b2369bb53b578493eec82314cde8c41ab12fe7551a59cf0.jpg)
@@ -296,7 +296,7 @@ she wrote back: 'Why are you crying?'
 
 6 Smartphones are used most often for texting / phoning / checking the time.
 
-> 教材页 p.101
+> 教材页 p.100（PDF p.101）
 
 
 ### Vocabulary
@@ -429,7 +429,7 @@ There aren't (5) .... skywriters left now. Susan's customers are usually compani
 
 6 A way B sort C type
 
-> 教材页 p.102
+> 教材页 p.101（PDF p.102）
 
 
 ![](../../images/d5aa2b6d0e3414bfdf8cef8f1fdfd6b4002bb6f1e538bbb54e75f0bb74bedf56.jpg)
@@ -526,7 +526,7 @@ Have you had breakfast yet?
 
 No, I haven't had breakfast yet.
 
-> 教材页 p.103
+> 教材页 p.102（PDF p.103）
 
 
 ### Vocabulary
@@ -633,7 +633,7 @@ It's worrying. I'm worried.
 
 8 I have a picture to / of / in you on my website.
 
-> 教材页 p.104
+> 教材页 p.103（PDF p.104）
 
 
 ![](../../images/4bfff25e1d6b64cf1571e743e68f13f22e2e7ac49551a0c0992a74c7886f6cd7.jpg)

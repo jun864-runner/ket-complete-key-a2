@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.37
+> 教材页 p.36（PDF p.37）
 
 
 ![](../../images/d8e5755353483a63936a59753940fad494670fa55620693daae39db1e547d3c7.jpg)
@@ -84,7 +84,7 @@ Work in pairs. What is your favourite sport? Why? Where do you play it? How ofte
 
 ![](../../images/fc730848448ffb9153c327de129a7f1ecbd094d6d63f9ce69b7e3dc67a7fea9c.jpg)
 
-> 教材页 p.38
+> 教材页 p.37（PDF p.38）
 
 
 ![](../../images/5ef7bd9bcad648ef6dff8d34408f58cff2bdf07a31412881a35113ac7383a2cf.jpg)
@@ -191,7 +191,7 @@ I love being with my family. My brother also does sport – for him it's footbal
 Tell us more about the things you like.
 My friends and I like shopping! I live in a village, so I get the bus to town and meet them there. Then we visit our favourite shops and we usually have a hot chocolate.
 
-> 教材页 p.39
+> 教材页 p.38（PDF p.39）
 
 
 **2 Match the rules (1-2) with the examples (a-b).**
@@ -283,7 +283,7 @@ For me, maths is the easiest subject!
 
 ![](../../images/9149725cc282500655202ba43842fdfa33e00ad065e0afe28987978ae76796da.jpg)
 
-> 教材页 p.40
+> 教材页 p.39（PDF p.40）
 
 
 **2 Look at the table. Then complete the rules.**
@@ -404,7 +404,7 @@ C Many different things.
 
 ### 更多资料关注微信 sun358080139
 
-> 教材页 p.41
+> 教材页 p.40（PDF p.41）
 
 
 ![](../../images/03928bfef6427a61eee17d7f2e05d2b167586604cb252fd472e3e8cedfbc9fa5.jpg)
@@ -497,7 +497,7 @@ He's from Spain. He's Spanish.
 Cristiane Justino (Brazil)
 Serena Williams (USA)*
 
-> 教材页 p.42
+> 教材页 p.41（PDF p.42）
 
 
 ### Writing Part 6

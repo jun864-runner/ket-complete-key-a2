@@ -99,18 +99,78 @@
       "title": "复习与附录",
       "items": [
         {
-          "title": "Vocabulary & Grammar Review 11",
-          "path": "#/page/content/extras/review-11.md",
+          "title": "Vocabulary & Grammar Review 1–2",
+          "path": "#/page/content/extras/review-01-02.md",
           "tag": "附录"
         },
         {
-          "title": "Vocabulary & Grammar Review 13",
-          "path": "#/page/content/extras/review-13.md",
+          "title": "Vocabulary & Grammar Review 3–4",
+          "path": "#/page/content/extras/review-03-04.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 5–6",
+          "path": "#/page/content/extras/review-05-06.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 7–8",
+          "path": "#/page/content/extras/review-07-08.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 9–10",
+          "path": "#/page/content/extras/review-09-10.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 11–12",
+          "path": "#/page/content/extras/review-11-12.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 13–14",
+          "path": "#/page/content/extras/review-13-14.md",
           "tag": "附录"
         },
         {
           "title": "Grammar reference",
           "path": "#/page/content/extras/grammar-reference.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Phrasal verbs",
+          "path": "#/page/content/extras/phrasal-verbs.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Writing bank",
+          "path": "#/page/content/extras/writing-bank.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Speaking bank",
+          "path": "#/page/content/extras/speaking-bank.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Pair work",
+          "path": "#/page/content/extras/pair-work.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Answer key & audio scripts 1",
+          "path": "#/page/content/extras/answer-key-1.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Answer key & audio scripts 2",
+          "path": "#/page/content/extras/answer-key-2.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Answer key & audio scripts 3",
+          "path": "#/page/content/extras/answer-key-3.md",
           "tag": "附录"
         }
       ]

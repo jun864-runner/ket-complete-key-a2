@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.57
+> 教材页 p.56（PDF p.57）
 
 
 ![](../../images/70f95862a588274c9d0ba21f866920022178acf09a16cd7450821cfc71fb717b.jpg)
@@ -218,7 +218,7 @@ Have you got wi-fi?
 
 Now check your score on page 149. Do you agree with the results? Compare your score with your partner's.
 
-> 教材页 p.58
+> 教材页 p.57（PDF p.58）
 
 
 ### Listening Part 5
@@ -311,7 +311,7 @@ Listen again. What did each person actually buy? Choose the correct option from 
 
 **3 Work in pairs. Are the sentences in Exercise 2 true for you?**
 
-> 教材页 p.59
+> 教材页 p.58（PDF p.59）
 
 
 ### Grammar
@@ -439,7 +439,7 @@ Were you sleeping at
 
 No, I wasn't. I was listening to music.
 
-> 教材页 p.60
+> 教材页 p.59（PDF p.60）
 
 
 ### Reading Part 2
@@ -518,7 +518,7 @@ Computer games are more popular than Hollywood movies, and every week I make a v
 
 ![](../../images/16f54ab5a4cc2d418aca40108edc8f06dbea69e33be94878b894d4df75dc2e44.jpg)
 
-> 教材页 p.61
+> 教材页 p.60（PDF p.61）
 
 
 ### Grammar
@@ -642,7 +642,7 @@ Could you ride a bike when you were four?
 
 No, I couldn't.
 
-> 教材页 p.62
+> 教材页 p.61（PDF p.62）
 
 
 ![](../../images/44600d6b372258886b23de2cc3da80b0229a3cb92e53dc115068123d0250896e.jpg)
@@ -728,7 +728,7 @@ Michelle
 
 ![](../../images/a3041705a395aa245375916caa8f5e75542737a78908a9bb89777e77fb0090fe.jpg)
 
-> 教材页 p.63
+> 教材页 p.62（PDF p.63）
 
 
 ### Grammar
@@ -858,100 +858,3 @@ A: Can you tell me where the supermarket is, please?
 B: Yes. Go down this road. Go (5).....the bridge and go straight (6).....for about 200 metres. Turn left at the (7).....lights and take the
 
 (8) ...... turning on the left.
-
-> 教材页 p.64
-
-
-### Grammar
-
-
-**1 Match the beginning of each sentence (1–6) with its ending (a–f).**
-
-
-1 We were lying in the garden f
-
-2 Someone took my bike
-
-3 My brother hurt his leg
-
-4 When I saw Emily in town
-
-5 The children were sleeping on the sofa
-
-6 You weren't listening to the teacher
-
-a she was talking to Jenny.
-
-b when he was playing hockey.
-
-c when she told us about the test.
-
-d when I was studying in the library.
-
-e when their parents came home.
-
-f when it started to rain.
-
-
-**2 Complete the sentences with the past continuous of the verb in brackets.**
-
-
-1 I ____ was messaging ____ (message) my best friend in the English lesson.
-
-2 What (you / do) when I phoned you yesterday?
-
-3 It....(not rain) when she left the house, but it is now.
-
-4 ____(your parents / sleep)
-when you got home?
-
-5 Dan and Ellie....(have) dinner at 7.30 last night.
-
-6 You (not watch) that terrible film, were you?
-
-
-**3 Complete the conversation with can, can't, could or couldn't and the verb in brackets.**
-
-
-Jill: Hi, Adam, is that a new app that you're using?
-
-Adam: Yes, it's great. It (1) ____ can do ____ (do) lots of things that I (2) ____ (not do) before.
-
-Jill: Like what? What (3)....(you / use) it for?
-
-Adam: When I'm running, it (4)....(show) me how far I'm running. And it (5)....(tell) me how fast I'm going, too.
-
-Jill: I had an app that (6)....(do) that, but I deleted it!
-
-Adam: Why?
-
-Jill: Because it always posted my information online, so everyone (7).....(see) how much I was running. I didn't like that.
-
-Adam: OK, my app has that, too, but I (8) .....
-(switch) if off, so people (9) .... (see) my
-private information. Only I (10) ....!
-
-![](../../images/5322ab080d36c6dffc921aadcda8117bca8ae22e723a7b1d45fafff1dd6e1c23.jpg)
-
-
-### Vocabulary
-
-
-**4 Complete the note with the verbs from the box.**
-
-
-check download email upload send
-
-I love technology. The most important thing in my bedroom isn't my bed - it's my tablet!
-I use it every day to (1)....things online and to (2)....films or music. My parents use their computers to (3)....their friends, but I don't do that very much. I (4)....messages to my friends about 50 times a day on my phone or on social media. I often (5)....photos, too, so other people can see what I'm doing.
-
-
-**5 Put the letters in order to make different kinds of music.**
-
-
-1 SCALCALIS .....classical...
-2 OPP .....
-3 ARP .....
-4 PAREO .....
-5 KORC .....
-6 ZAJZ ....

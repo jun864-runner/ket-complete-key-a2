@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.71
+> 教材页 p.70（PDF p.71）
 
 
 **10 It's going to be sunny**
@@ -114,7 +114,7 @@ Work in pairs.
 
 Look at questions 1–5 and underline the key words.
 
-> 教材页 p.72
+> 教材页 p.71（PDF p.72）
 
 
 ![](../../images/9aa06b0f637f005cb66954154247215717cee11e17711504c7ba14ca92deaee0.jpg)
@@ -209,7 +209,7 @@ What's the weather like?
 
 3 What is the weather going to be like tomorrow?
 
-> 教材页 p.73
+> 教材页 p.72（PDF p.73）
 
 
 ![](../../images/ae85e90326a2b19c0ab84b4f638704e1900eef24335147fa6d07799ede414a7e.jpg)
@@ -323,7 +323,7 @@ No, he isn't. He's going to stay in.
 
 Listen and repeat the two ways of saying going to.
 
-> 教材页 p.74
+> 教材页 p.73（PDF p.74）
 
 
 ### Listen and practise saying the sentences.
@@ -386,7 +386,7 @@ We took a boat trip to a nearby island. We had to get up before it got light to 
 
 My friends and I love walking, so we went on a walking tour. It started at 10 am. They do them in all weathers, all year round. It was interesting because we needed to use maps and find our own way! The walk lasted three hours, through the forest and along the beach, and we had lunch too. Our guide was interesting – he knew everything about the island! At the end, there's a little shop where you can buy T-shirts and stuff.
 
-> 教材页 p.75
+> 教材页 p.74（PDF p.75）
 
 
 ### Vocabulary Places
@@ -509,7 +509,7 @@ You .... start early.
 
 You .... pick one that's too hard for you.
 
-> 教材页 p.76
+> 教材页 p.75（PDF p.76）
 
 
 **4 Look at the signs. What are they saying? Use You must or You mustn't and words from the box.**
@@ -633,7 +633,7 @@ Dad's happy. He likes walking, and he isn't worried (4)...... getting wet. But M
 
 (6) you still thinking about where to go on holiday? Take my advice. Don't come here! Love, Carol
 
-> 教材页 p.77
+> 教材页 p.76（PDF p.77）
 
 
 ### Grammar
@@ -738,111 +738,3 @@ B: Good thanks / idea!
 4 What t....weather! Let's stay at home today.
 
 5 Don't order the soup. It's h....
-
-> 教材页 p.78
-
-
-### Grammar
-
-
-**1 Put the words in the correct order to complete the conversation.**
-
-
-Jim: Hi, Kerry. What are you doing?
-
-Kerry: I'm packing. (1) /We're.going.to.go.to.Scotland.tomorrow... (to Scotland / going to / We're /tomorrow / go)
-
-Jim: Oh, that's nice. (2) .....
-(going to / you / fly / Are)?
-
-Kerry: (3) ....(aren't / No, / fly / we / going to). I'm afraid of flying!
-(4) ....(drive / is / going to / My dad).
-
-Jim: (5)....(you / stay / Where / going to / are)?
-
-Kerry: In a tent!
-
-Jim: (6)....(fun / going to / That's / be).
-
-Kerry: I hope so!
-
-
-**2 Complete the sentences with must/mustn't and verbs from the box.**
-
-
-<table><tr><td>be drink try ride sendopen talk go</td></tr></table>
-
-1 She failed her test again. She ....must...try.... harder.
-
-2 Hurry up! We ..... late for school.
-
-3 Shh! You in the exam.
-
-4 The children to bed now, or they'll be tired in the morning.
-
-5 I'm so thirsty. I something.
-
-6 I'll give you your present now – but you .... it before your birthday!
-
-7 It was nice to meet you. You .... me your email address.
-
-8 You .... your bike here – it's too dangerous.
-
-
-### Vocabulary
-
-
-**3 Choose the correct option, A, B or C.**
-
-
-1 We don't need to wear our coats because it's going to be .... today.
-A hot B cold C foggy
-
-2 It was so...... that my hat came off!
-A sunny B windy C hot
-
-3 We couldn't go skiing because it didn't..... enough.
-A rain B snow C wind
-
-4 It's.... Don't forget your umbrella!
-A foggy B snowing C raining
-
-5 Please turn on the heating. It's really...... in here.
-A hot B cold C sunny
-
-6 It is so ....outside, I can't see the other side of the street!
-A foggy B windy C hot
-
-
-**4 Complete the crossword with words from Unit 10.**
-
-
-![](../../images/5e7a153cedb81c9d6675940bc895edf84cf283448a2a6426d2026ddc9eb1b10b.jpg)
-
-
-### Across
-
-
-3 This is very high and there is often snow on the top of it.
-
-6 You must travel over water to get to this.
-
-9 Summer, for example.
-
-10 There are a lot of trees in this place.
-
-
-### Down
-
-
-1 People like to go to this place next to the sea.
-
-2 summer, ..., winter
-
-4 winter, ..., summer
-
-5 This is water which moves from the land to the sea.
-
-7 An area of water with land all around it.
-
-8 A very hot place where it doesn't rain much.

@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.23
+> 教材页 p.22（PDF p.23）
 
 
 ![](../../images/c04c5545d48961413fd940f5f98c21ebbf8b96229f67745ea9746e09e0fb3a12.jpg)
@@ -107,7 +107,7 @@ recipe (noun) a set of instructions telling you how to prepare and cook food, in
 
 ![](../../images/1359a8d66862803185d63ff3197406ad508f7c88bf66a4361e3fe33b991a881d.jpg)
 
-> 教材页 p.24
+> 教材页 p.23（PDF p.24）
 
 
 ### Young chef
@@ -221,7 +221,7 @@ Listen and underline the end-of-word -s in each word. Notice how they sound diff
 
 ![](../../images/4255dc9db3737f47c8aea7efeab96dba1840888d7200e3670160872370aaecc3.jpg)
 
-> 教材页 p.25
+> 教材页 p.24（PDF p.25）
 
 
 ### Grammar
@@ -345,7 +345,7 @@ Would you like some milk?
 
 No, thanks. I don't like milk. Have you got any ... ?
 
-> 教材页 p.26
+> 教材页 p.25（PDF p.26）
 
 
 **1 How often do you eat cake? Do you eat it when you have a special day?**
@@ -476,7 +476,7 @@ books biscuits bottles of water
 
 music chocolate tea
 
-> 教材页 p.27
+> 教材页 p.26（PDF p.27）
 
 
 <table><tr><td colspan="3">Breakfast menu</td></tr><tr><td>cereal</td><td>sausage</td><td>eggs</td></tr><tr><td>cheese</td><td>cake</td><td></td></tr><tr><td>toast</td><td>fruit</td><td></td></tr><tr><td colspan="3">Drinks</td></tr><tr><td>tea</td><td>water</td><td></td></tr><tr><td>juice</td><td>milk B</td><td></td></tr><tr><td>coffee</td><td></td><td></td></tr></table>
@@ -577,7 +577,7 @@ my phone when you have time.
 Love,
 Teri
 
-> 教材页 p.28
+> 教材页 p.27（PDF p.28）
 
 
 ### Speaking Part 2

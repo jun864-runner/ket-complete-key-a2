@@ -56,7 +56,7 @@ flowchart LR
 
 > 以下按教材页码整理，保留原文、图片与表格；OCR 可能存在少量噪音。
 
-> 教材页 p.93
+> 教材页 p.92（PDF p.93）
 
 
 **13 What's your hobby?**
@@ -100,7 +100,7 @@ flowchart LR
 
 4 What are your hobbies? Which hobby would you like to try? Why?
 
-> 教材页 p.94
+> 教材页 p.93（PDF p.94）
 
 
 ### Listening Part 3
@@ -206,7 +206,7 @@ The wall has easy climbs and hard climbs. You practise on the easy parts first. 
 
 I've lived in this town for five years and at first, I thought it was really boring. But I didn't know about Adventure Zone! Now I think I live in the best place! It's awesome.
 
-> 教材页 p.95
+> 教材页 p.94（PDF p.95）
 
 
 **3 Match the beginning of each sentence with its ending to complete the rules.**
@@ -341,7 +341,7 @@ bad slow easy sad good happy
 
 climb cook cycle dance paint run sing swim
 
-> 教材页 p.96
+> 教材页 p.95（PDF p.96）
 
 
 ### Reading Part 3
@@ -413,7 +413,7 @@ Best of luck, James!
 
 *Have you ever played Go? Would you like to?*
 
-> 教材页 p.97
+> 教材页 p.96（PDF p.97）
 
 
 ### Grammar
@@ -536,7 +536,7 @@ I'd like to be a nurse, because I like looking after people. I wouldn't like ...
 
 ![](../../images/26fe598599c4a745db54784bcff1bd7ee032cbef3a588edbfed79f72bba77915.jpg)
 
-> 教材页 p.98
+> 教材页 p.97（PDF p.98）
 
 
 ![](../../images/50afa195797609005f38124a735fb7e1bc888454aafdee5b45875d80c26ac22e.jpg)
