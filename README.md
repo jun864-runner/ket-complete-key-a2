@@ -6,6 +6,10 @@
 - 复习与附录页（Revision / Review / Grammar reference / Wordlist 等）
 - 静态站点：HTML + Markdown + Mermaid + 站内搜索
 
+## 在线站点
+
+- <https://jun864-runner.github.io/ket-complete-key-a2/>
+
 ## 本地打开
 
 ```bash
