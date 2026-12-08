@@ -1,0 +1,63 @@
+{
+  "title": "Complete Key A2 拆书",
+  "subtitle": "KET for Schools 备课知识库",
+  "kicker": "TEACHER-READY BOOK NOTES",
+  "description": "把《Complete Key for Schools Student's Book (A2)》拆成独立教师可直接上手的单元备课页：目标、语言点、KET 题型、课堂流程与教材原文定位。",
+  "mark": "K",
+  "stats": [
+    "14 个单元",
+    "A2 / KET for Schools",
+    "备课导向"
+  ],
+  "sidebarFoot": "基于当前 MinerU 提取内容整理<br>面向教学准备，非原书替代",
+  "homeIntro": "这是给英语独立教师用的 KET 备课拆书站。先看总览选单元，再按“备课速览”直接上课；需要细节时再下钻到按页整理的教材内容。",
+  "featured": [
+    {
+      "title": "全书总览",
+      "path": "#/page/content/overview.md",
+      "desc": "单元主题、语法、词汇与 KET 技能地图。",
+      "meta": "先看这个"
+    },
+    {
+      "title": "教师快备课",
+      "path": "#/page/content/teacher-playbook.md",
+      "desc": "一页备课法、板书模板、KET 技能动作。",
+      "meta": "通用方法"
+    },
+    {
+      "title": "Unit 1 · Hi, how are you?",
+      "path": "#/page/content/units/u01-hi-how-are-you.md",
+      "desc": "第一单元备课示例。",
+      "meta": "示例单元"
+    }
+  ],
+  "facts": [
+    {
+      "label": "书名",
+      "value": "Complete Key for Schools Student's Book (A2)"
+    },
+    {
+      "label": "单元",
+      "value": "14 Units + 复习/附录"
+    },
+    {
+      "label": "用途",
+      "value": "英语独立教师快速备课 / KET 训练"
+    },
+    {
+      "label": "形式",
+      "value": "静态 HTML + Markdown + Mermaid"
+    }
+  ],
+  "sections": [
+    {
+      "title": "怎么用",
+      "body": "先打开单元页顶部的“45-60 分钟快课方案”，直接拿来当课纲；再从“教材内容（按页整理）”挑词、句、题。"
+    },
+    {
+      "title": "覆盖边界",
+      "body": "内容来自当前 MinerU 提取结果，已按教材页码重组；少量 OCR 噪音/版式缺失存在，不替代原书。"
+    }
+  ],
+  "footer": "Made for fast lesson prep · 基于 Complete Key for Schools Student's Book (A2) 提取内容整理"
+}

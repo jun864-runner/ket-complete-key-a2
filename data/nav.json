@@ -1,0 +1,129 @@
+{
+  "groups": [
+    {
+      "title": "开始",
+      "items": [
+        {
+          "title": "首页",
+          "path": "#/",
+          "tag": "入口"
+        },
+        {
+          "title": "全书总览",
+          "path": "#/page/content/overview.md",
+          "tag": "地图"
+        },
+        {
+          "title": "教师快备课",
+          "path": "#/page/content/teacher-playbook.md",
+          "tag": "方法"
+        }
+      ]
+    },
+    {
+      "title": "Units",
+      "items": [
+        {
+          "title": "Unit 1 · Hi, how are you?",
+          "path": "#/page/content/units/u01-hi-how-are-you.md",
+          "tag": "U1"
+        },
+        {
+          "title": "Unit 2 · We're going home",
+          "path": "#/page/content/units/u02-were-going-home.md",
+          "tag": "U2"
+        },
+        {
+          "title": "Unit 3 · Dinner time",
+          "path": "#/page/content/units/u03-dinner-time.md",
+          "tag": "U3"
+        },
+        {
+          "title": "Unit 4 · I'm shopping!",
+          "path": "#/page/content/units/u04-im-shopping.md",
+          "tag": "U4"
+        },
+        {
+          "title": "Unit 5 · It's my favourite sport!",
+          "path": "#/page/content/units/u05-my-favourite-sport.md",
+          "tag": "U5"
+        },
+        {
+          "title": "Unit 6 · Have you got any homework?",
+          "path": "#/page/content/units/u06-homework.md",
+          "tag": "U6"
+        },
+        {
+          "title": "Unit 7 · Let's go to the museum",
+          "path": "#/page/content/units/u07-lets-go-to-the-museum.md",
+          "tag": "U7"
+        },
+        {
+          "title": "Unit 8 · Did you get my message?",
+          "path": "#/page/content/units/u08-did-you-get-my-message.md",
+          "tag": "U8"
+        },
+        {
+          "title": "Unit 9 · I love that film!",
+          "path": "#/page/content/units/u09-i-love-that-film.md",
+          "tag": "U9"
+        },
+        {
+          "title": "Unit 10 · It's going to be sunny",
+          "path": "#/page/content/units/u10-going-to-be-sunny.md",
+          "tag": "U10"
+        },
+        {
+          "title": "Unit 11 · I like to keep fit",
+          "path": "#/page/content/units/u11-keep-fit.md",
+          "tag": "U11"
+        },
+        {
+          "title": "Unit 12 · Have you ever been on a plane?",
+          "path": "#/page/content/units/u12-ever-been-on-a-plane.md",
+          "tag": "U12"
+        },
+        {
+          "title": "Unit 13 · What's your hobby?",
+          "path": "#/page/content/units/u13-whats-your-hobby.md",
+          "tag": "U13"
+        },
+        {
+          "title": "Unit 14 · Keep in touch!",
+          "path": "#/page/content/units/u14-keep-in-touch.md",
+          "tag": "U14"
+        }
+      ]
+    },
+    {
+      "title": "复习与附录",
+      "items": [
+        {
+          "title": "Vocabulary & Grammar Review 11",
+          "path": "#/page/content/extras/review-11.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Vocabulary & Grammar Review 13",
+          "path": "#/page/content/extras/review-13.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Grammar reference",
+          "path": "#/page/content/extras/grammar-reference.md",
+          "tag": "附录"
+        }
+      ]
+    },
+    {
+      "title": "说明",
+      "items": [
+        {
+          "title": "来源与说明",
+          "path": "#/page/content/reference/source-note.md",
+          "tag": "边界"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="拆书实验室：用 Markdown、HTML 与 Mermaid 把一本好书拆成可检索、可复习的知识库。">
+  <title>拆书实验室</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='serif'>书</text></svg>">
+</head>
+<body>
+  <div id="progress"></div>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menu-btn" aria-label="打开目录">☰</button>
+    <a class="brand" href="#/" id="brand">
+      <span class="brand-mark">书</span>
+      <span class="brand-text"><strong>拆书实验室</strong><span>BOOK NOTES</span></span>
+    </a>
+    <span class="topbar-spacer"></span>
+    <button class="search-trigger" id="search-trigger" aria-label="搜索">
+      <span>搜索笔记</span><kbd>Ctrl K</kbd>
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main" id="app">
+      <div class="loading">正在打开这本书…</div>
+    </main>
+  </div>
+
+  <!-- 搜索弹层 -->
+  <div class="search-modal" id="search-modal">
+    <div class="search-panel">
+      <div class="search-head">
+        <span style="color:var(--ink-faint)">⌕</span>
+        <input id="search-input" type="search" placeholder="搜索标题、概念、句子…" autocomplete="off">
+        <span class="esc">ESC</span>
+        <button class="icon-btn" id="search-close" aria-label="关闭" style="border:0;background:none">×</button>
+      </div>
+      <div class="search-results" id="search-results">
+        <div class="search-empty">输入关键词开始搜索</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 详情弹层 -->
+  <div class="search-modal" id="detail-modal">
+    <div class="search-panel detail-panel">
+      <div class="search-head">
+        <strong style="flex:1;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint)">建议详情</strong>
+        <button class="icon-btn" id="detail-close" aria-label="关闭" style="border:0;background:none">×</button>
+      </div>
+      <div class="detail-body" id="detail-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/marked.min.js"></script>
+  <script>
+    if (!window.marked) {
+      document.write('<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"><\/script>');
+    }
+  </script>
+  <script src="assets/js/mermaid.min.js"></script>
+  <script>
+    if (!window.mermaid) {
+      document.write('<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"><\/script>');
+    }
+  </script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
